@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpendTrack — the easy way to balance</title>
+<style>
+  :root { --accent:#5B5BD6; --ink:#0B0B0F; --muted:#6B7280; --bg:#F4F5F7; --card:#FFFFFF; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+         color:var(--ink); background:var(--bg); line-height:1.55; }
+  .wrap { max-width:720px; margin:0 auto; padding:48px 22px 64px; }
+  header { text-align:center; padding:32px 0 8px; }
+  .mark { width:72px; height:72px; border-radius:20px; background:var(--accent); display:inline-flex;
+          align-items:center; justify-content:center; box-shadow:0 10px 30px rgba(91,91,214,.35); }
+  .mark svg { width:42px; height:42px; }
+  h1 { font-size:2rem; margin:18px 0 4px; letter-spacing:-.02em; }
+  .tagline { color:var(--muted); font-size:1.1rem; margin:0 0 8px; }
+  .card { background:var(--card); border:1px solid #E9EBEE; border-radius:20px; padding:24px 26px; margin:22px 0; }
+  h2 { font-size:1.15rem; margin:0 0 10px; }
+  p { color:#33363D; }
+  .links { display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:18px; }
+  .btn { display:inline-block; text-decoration:none; font-weight:600; padding:11px 18px; border-radius:12px;
+         background:var(--accent); color:#fff; }
+  .btn.secondary { background:#EFF1F4; color:var(--ink); }
+  footer { text-align:center; color:var(--muted); font-size:.9rem; margin-top:36px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="mark" aria-hidden="true">
+      <svg viewBox="0 0 100 100" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M8 74 L40 50 L58 60 L92 18"/><path d="M70 18 L92 18 L92 42"/>
+      </svg>
+    </span>
+    <h1>SpendTrack</h1>
+    <p class="tagline">the easy way to balance</p>
+  </header>
+
+  <div class="card">
+    <h2>Private, on-device money tracking</h2>
+    <p>SpendTrack helps you log expenses and income in seconds and see where your
+    money goes — with per-category budgets, alerts when you’re close to or over a
+    limit, and clear insights. No accounts, no ads, and your data never leaves your
+    device.</p>
+  </div>
+
+  <div class="links">
+    <a class="btn" href="privacy.html">Privacy Policy</a>
+    <a class="btn secondary" href="terms.html">Terms of Use</a>
+    <a class="btn secondary" href="support.html">Support</a>
+  </div>
+
+  <footer>© 2026 SpendTrack · Made with care.</footer>
+</div>
+</body>
+</html>
